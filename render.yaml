@@ -1,0 +1,40 @@
+services:
+  - type: web
+    name: documind-rag-api
+    runtime: node
+    rootDir: server
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: CLIENT_URL
+        sync: false
+      - key: MONGODB_URI
+        sync: false
+      - key: MONGODB_DB_NAME
+        value: documind_rag
+      - key: MONGODB_VECTOR_INDEX
+        value: vector_index
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_CHAT_MODEL
+        value: gemini-2.5-flash
+      - key: GEMINI_EMBEDDING_MODEL
+        value: gemini-embedding-001
+      - key: EMBEDDING_DIMENSIONS
+        value: "3072"
+      - key: JWT_SECRET
+        generateValue: true
+      - key: FREE_MAX_DOCS
+        value: "3"
+      - key: FREE_MAX_QUERIES_PER_DAY
+        value: "25"
+      - key: PRO_MAX_DOCS
+        value: "50"
+      - key: PRO_MAX_QUERIES_PER_DAY
+        value: "500"
+      - key: MAX_PDF_SIZE_MB
+        value: "10"

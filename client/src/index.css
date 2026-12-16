@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-950 text-slate-100 font-sans;
+  }
+}
+
+/* Custom sleek scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.25);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.45);
+}
+
+.markdown-body p {
+  @apply mb-2 last:mb-0 leading-relaxed;
+}
+
+.markdown-body ul {
+  @apply list-disc pl-5 mb-2 space-y-1;
+}
+
+.markdown-body ol {
+  @apply list-decimal pl-5 mb-2 space-y-1;
+}
+
+.markdown-body code {
+  @apply bg-slate-800/90 text-indigo-300 px-1.5 py-0.5 rounded text-xs font-mono;
+}
+
+.markdown-body pre {
+  @apply bg-slate-900 border border-slate-800 rounded-lg p-3 overflow-x-auto my-2 text-xs;
+}
+
+.markdown-body strong {
+  @apply text-white font-semibold;
+}
