@@ -17,7 +17,7 @@ export const env = {
   vectorIndexName: process.env.MONGODB_VECTOR_INDEX || 'vector_index',
 
   geminiApiKey: process.env.GEMINI_API_KEY || process.env.GOOGLE_API_KEY || '',
-  geminiChatModel: process.env.GEMINI_CHAT_MODEL || 'gemini-2.5-flash',
+  geminiChatModel: process.env.GEMINI_CHAT_MODEL || 'gemini-3.5-flash-lite',
   geminiEmbeddingModel: process.env.GEMINI_EMBEDDING_MODEL || 'gemini-embedding-001',
   embeddingDimensions: toInt(process.env.EMBEDDING_DIMENSIONS, 3072),
 

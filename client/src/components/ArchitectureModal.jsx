@@ -25,7 +25,7 @@ const STEPS = [
   {
     icon: MessageSquare,
     title: '5. Grounded Gemini Synthesis',
-    desc: 'ChatGoogleGenerativeAI (gemini-2.5-flash) synthesizes answers strictly from top-K chunks with clickable [Page X] citations.',
+    desc: 'ChatGoogleGenerativeAI (gemini-3.5-flash-lite) synthesizes answers strictly from top-K chunks with clickable [Page X] citations.',
   },
 ];
 

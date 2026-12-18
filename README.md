@@ -5,7 +5,7 @@ A full-stack **AI-Powered SaaS platform** that enables users to upload dense PDF
 ## Tech Stack
 - **Frontend:** React, Vite, Tailwind CSS, Lucide Icons, React Markdown
 - **Backend:** Node.js, Express, Multer, JWT Authentication, Helmet, Rate Limiting
-- **AI / RAG:** LangChain (`@langchain/core`, `@langchain/textsplitters`, `@langchain/google-genai`, `@langchain/mongodb`), Gemini API (`gemini-2.5-flash` & `gemini-embedding-001`)
+- **AI / RAG:** LangChain (`@langchain/core`, `@langchain/textsplitters`, `@langchain/google-genai`, `@langchain/mongodb`), Gemini API (`gemini-3.5-flash-lite` & `gemini-embedding-001`)
 - **Database & Vector Store:** MongoDB Atlas Vector Search (`document_chunks`), MongoDB GridFS (`pdf_files`), Users & Persistent Chat History
 
 ## Key SaaS & Engineering Features
